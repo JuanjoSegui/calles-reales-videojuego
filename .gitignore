@@ -1,0 +1,17 @@
+# Lo genera Godot
+.godot/
+
+# Lo baja preparar.py: no se sube (cada servicio tiene sus condiciones)
+.cache/
+datos/*
+!datos/.gdignore
+
+# Lo que graba el juego
+capturas/*
+!capturas/.gdignore
+grabacion/*
+!grabacion/.gdignore
+.chrome-grabacion/
+
+.DS_Store
+__pycache__/
